@@ -13,6 +13,14 @@ Flick garde en mémoire les 30 dernières secondes de ton écran. Il se passe qu
 | Clé API | `/my` sur le Discord |
 | Limites d'envoi | images de 8 Mo, clips de 2 minutes et 95 Mo |
 
+On a construit Flick.
+
+---|---|
+| Site | [goflick.lol](https://goflick.lol) |
+| Plateforme | Windows 10 et 11 |
+| Clé API | `/my` sur le Discord |
+| Limites d'envoi | images de 8 Mo, clips de 2 minutes et 95 Mo |
+
 ### Ce qu'on construit
 
 **Flick.** L'app Windows, en Rust avec GPUI. Replay instantané encodé par la carte graphique (NVENC, AMF ou Quick Sync), captures de zone ou d'écran, bibliothèque de clips à renommer, partager ou supprimer.
